@@ -10,9 +10,9 @@
 
 - 주인공 (오덕구)
 - 아이돌 (황보지수)
-- 사장 (Main Boss)
-- 프로듀서 1 (Middie Boss 1)
-- 프로듀서 2 (Middie Boss 2)
+- 사장 (Main Boss) 테토남
+- 프로듀서 1 (Middie Boss 1) 에겐남1
+- 프로듀서 2 (Middie Boss 2) 에겐남2
 - 기타 직원들 (Job Mob)
 
 # 아이템
