@@ -14,17 +14,21 @@
 
 # 시스템
 
-## 입력
-
-입력 관련 클래스(Input Manager)
-
 ## 데이터
 
 데이터 관련 클래스(Data Manager). 즉, JSON 직렬화/역직렬화 파일 입출력 기능
 
+![data_uml](./resource/data_uml.svg)
+
+## 입력
+
+입력 관련 클래스(Input Manager)
+
 ## 소리
 
 소리 관련 클래스(Sound Manager)
+
+![input_and_sound_manager_uml](./resource/input_and_sound_manager_uml.svg)
 
 # 오브젝트
 
@@ -72,9 +76,13 @@
     >> 
     ```
 
+![scene_uml](./resource/scene_uml.svg)
+
 ## 맵
 
 ## 캐릭터
+
+![object_uml](./resource/object_uml.svg)
 
 ### 전투
 
