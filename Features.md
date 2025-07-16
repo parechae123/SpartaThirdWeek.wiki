@@ -20,19 +20,37 @@
 
 ![data_uml](./.resource/data_uml.svg)
 
+>>[!warning]
+>> 차후에 변경 가능성이 높음
+
 ## 입력
 
 입력 관련 클래스(Input Manager)
+
+![input_uml](./.resource/input_uml.svg)
+
+```csharp
+public void GetConsoleKey()
+{
+    while (true)
+    {
+        if (Console.KeyAvailable)
+        {
+            InputCallback?.Invoke(Console.ReadKey());
+        }
+    }
+}
+```
 
 ## 소리
 
 소리 관련 클래스(Sound Manager)
 
-![input_and_sound_manager_uml](./.resource/input_and_sound_manager_uml.svg)
-
 # 오브젝트
 
 ## 씬(Scene)
+
+![scene_uml](./.resource/scene_uml.svg)
 
 1. **게임 시작 화면**
 
@@ -76,13 +94,11 @@
     >> 
     ```
 
-![scene_uml](./.resource/scene_uml.svg)
-
 ## 맵
 
 ## 캐릭터
 
-![object_uml](./.resource/object_uml.svg)
+![object_uml](./.resource/gameobject_uml.svg)
 
 ### 전투
 
