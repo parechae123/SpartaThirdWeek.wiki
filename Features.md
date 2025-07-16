@@ -55,7 +55,7 @@ public void GetConsoleKey()
 ## 씬(Scene)
 
 <details>
-<summary>필수 작성 내용</summary>
+<summary><b>필수 작성 내용</b></summary>
 
 1. **게임 시작 화면**
 
@@ -114,7 +114,7 @@ public void GetConsoleKey()
 ### 전투
 
 <details>
-<summary>필수 작성 내용</summary>
+<summary><b>필수 작성 내용</b></summary>
 
 - **진행 방법**
     - 전투를 시작하면 1~4마리의 몬스터가 랜덤하게 등장한다.
@@ -142,6 +142,11 @@ public void GetConsoleKey()
     >>
     ```
 </details>
+
+<br>
+
+> [!note]
+> '오디션' 게임과 같은 전투 시스템을 가진다. 방향키 입력 노드들이 순차적으로 주어지며 주어진 시간 안에 모두 정확하게 입력하여 공격을 방어하는 방식이다.
 
 - 일반 적 전투 : RPG 메이커의 전투 방식과 동일하다. Player가 모든 적을 쓰러뜨리거나 '도망친다' 매뉴를 선택하면 해당 전투는 종료된다. 종료 이후 경험치와 보상이 주어진다.
 - 보스 적 전투
