@@ -16,9 +16,13 @@
 
 ## 데이터
 
-데이터 관련 클래스(Data Manager). 즉, JSON 직렬화/역직렬화 파일 입출력 기능
+![data_uml](./.resource/data_uml_01.svg)
 
-![data_uml](./.resource/data_uml.svg)
+![data_uml](./.resource/data_uml_02.svg)
+
+![data_uml](./.resource/data_uml_03.svg)
+
+데이터 관련 클래스(Data Manager). 즉, JSON 직렬화/역직렬화 파일 입출력 기능
 
 > [!warning]
 > 차후에 변경 가능성이 높음
