@@ -20,8 +20,8 @@
 
 ![data_uml](./.resource/data_uml.svg)
 
->>[!warning]
->> 차후에 변경 가능성이 높음
+> [!warning]
+> 차후에 변경 가능성이 높음
 
 ## 입력
 
@@ -50,7 +50,8 @@ public void GetConsoleKey()
 
 ## 씬(Scene)
 
-![scene_uml](./.resource/scene_uml.svg)
+<details>
+<summary>필수 작성 내용</summary>
 
 1. **게임 시작 화면**
 
@@ -93,6 +94,12 @@ public void GetConsoleKey()
     원하시는 행동을 입력해주세요.
     >> 
     ```
+</details>
+
+![scene_uml](./.resource/scene_uml.svg)
+
+> [!Note]
+> StageScene에는 GameObject와 Map 두 가지만 존재한다. BattleScene에서 Player와 Enemy 객체를 생성한다.
 
 ## 맵
 
@@ -101,6 +108,9 @@ public void GetConsoleKey()
 ![object_uml](./.resource/gameobject_uml.svg)
 
 ### 전투
+
+<details>
+<summary>필수 작성 내용</summary>
 
 - **진행 방법**
     - 전투를 시작하면 1~4마리의 몬스터가 랜덤하게 등장한다.
@@ -127,8 +137,9 @@ public void GetConsoleKey()
     원하시는 행동을 입력해주세요.
     >>
     ```
+</details>
 
-- 일반 적 전투
+- 일반 적 전투 : RPG 메이커의 전투 방식과 동일하다. Player가 모든 적을 쓰러뜨리거나 '도망친다' 매뉴를 선택하면 해당 전투는 종료된다. 종료 이후 경험치와 보상이 주어진다.
 - 보스 적 전투
 
 ### 대화
