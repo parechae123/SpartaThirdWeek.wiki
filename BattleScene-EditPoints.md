@@ -39,9 +39,12 @@ https://github.com/user-attachments/assets/c9ca47ad-1670-4481-ae6d-e6ffeda42c52
 
 
 부득이하게 제가 나머지 진행을 못할 시 로컬 세팅입니다.
+
 <img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/fcd3672f-2cff-49e2-b44e-d4182189a370" />
 메인씬
+
 <img width="654" height="270" alt="image" src="https://github.com/user-attachments/assets/5b417733-7f01-40c1-9eb9-b7203d682f9c" />
+
 씬 팩토리(현재 두개있으니 조심)
 그 외 제이슨 맵데이터 >=3이어야 하는부분
 
