@@ -9,6 +9,7 @@
 BattleScene : 150 (Timer()함수)
 
 <img width="1787" height="100" alt="image" src="https://github.com/user-attachments/assets/3cbdaf97-7753-4a8e-af5d-1ebe42743e34" />
-
+에셋중에 화살표를 이미 구해두셨더라구요 SpriteRenderer를 찾지 못해 적용하진 못했습니다
 BattleScene : 145 (RenderingNotes()함수)
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/41c63b07-90bf-47e9-ad2f-2ffc65693bb1" />
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/41c63b07-90bf-47e9-ad2f-2ffc65693bb1" />
