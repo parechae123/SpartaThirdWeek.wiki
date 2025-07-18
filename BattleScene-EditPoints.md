@@ -29,12 +29,17 @@ null을 리턴하지 않을때 주석 해제하면 될 것 같습니다.
 
 monsterHit은 playerData가 null이 아니고 몬스터 지정 시퀀스를 만들어야 할 것 같습니다.
 현재 구상으로는 별도의 몬스터 타게팅 index와 bool값을 만들고(혼동 방지)
-불값이 true인동안 업데이트를 멈추게 하면 될 것 같습니다(input과 update는 별도의 쓰레드임을 착안)
+불값이 true인동안 update를 리턴시키면 될 것 같습니다
 
 
-구현 프리뷰
+현재 진행도
+https://github.com/user-attachments/assets/6529abbc-a5a7-445f-acc3-325ece5362a2
 
-https://github.com/user-attachments/assets/82fae053-c822-4ede-819e-2eedbfaadd36
 
-
+부득이하게 제가 나머지 진행을 못할 시 로컬 세팅입니다.
+<img width="511" height="225" alt="image" src="https://github.com/user-attachments/assets/fcd3672f-2cff-49e2-b44e-d4182189a370" />
+메인씬
+<img width="654" height="270" alt="image" src="https://github.com/user-attachments/assets/5b417733-7f01-40c1-9eb9-b7203d682f9c" />
+씬 팩토리(현재 두개있으니 조심)
+그 외 제이슨 맵데이터 >=3이어야 하는부분
 
