@@ -33,7 +33,9 @@ monsterHit은 playerData가 null이 아니고 몬스터 지정 시퀀스를 만�
 
 
 현재 진행도
-https://github.com/user-attachments/assets/6529abbc-a5a7-445f-acc3-325ece5362a2
+
+https://github.com/user-attachments/assets/c9ca47ad-1670-4481-ae6d-e6ffeda42c52
+
 
 
 부득이하게 제가 나머지 진행을 못할 시 로컬 세팅입니다.
