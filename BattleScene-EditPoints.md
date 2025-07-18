@@ -34,3 +34,7 @@ monsterHit은 playerData가 null이 아니고 몬스터 지정 시퀀스를 만�
 
 구현 프리뷰
 
+https://github.com/user-attachments/assets/82fae053-c822-4ede-819e-2eedbfaadd36
+
+
+
