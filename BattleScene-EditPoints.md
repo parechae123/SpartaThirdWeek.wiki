@@ -20,7 +20,17 @@ BattleScene : 145 (RenderingNotes()함수)
 RtanRPG.FSM.MonsterStates.Idle,Attack,Die에 각각 해당하는 이미지 렌더링 설정 해야합니다.
 
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/41c63b07-90bf-47e9-ad2f-2ffc65693bb1" />
+<img width="1025" height="41" alt="image" src="https://github.com/user-attachments/assets/6ef729e4-810a-4831-b999-862f7f7bfed2" />
+
+<img width="1250" height="84" alt="image" src="https://github.com/user-attachments/assets/49cf72f7-5169-46c0-abf9-ef3f97f691cc" />
+둘 다 BattleScene의 해당 줄에 존재하는데 후자는 추후 playerData가 
+
+null을 리턴하지 않을때 주석 해제하면 될 것 같습니다.
+
+monsterHit은 playerData가 null이 아니고 몬스터 지정 시퀀스를 만들어야 할 것 같습니다.
+현재 구상으로는 별도의 몬스터 타게팅 index와 bool값을 만들고(혼동 방지)
+불값이 true인동안 업데이트를 멈추게 하면 될 것 같습니다(input과 update는 별도의 쓰레드임을 착안)
+
 
 구현 프리뷰
 
