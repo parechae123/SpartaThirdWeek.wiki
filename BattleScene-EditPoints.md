@@ -15,4 +15,12 @@ BattleScene : 150 (Timer()함수)
 
 BattleScene : 145 (RenderingNotes()함수)
 
+<img width="743" height="299" alt="image" src="https://github.com/user-attachments/assets/29e757ce-56d7-4cb9-8093-c9c25c0e8e70" />
+
+RtanRPG.FSM.MonsterStates.Idle,Attack,Die에 각각 해당하는 이미지 렌더링 설정 해야합니다.
+
+
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/41c63b07-90bf-47e9-ad2f-2ffc65693bb1" />
+
+구현 프리뷰
+
